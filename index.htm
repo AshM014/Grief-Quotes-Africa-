@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8">
+  <link href="storage/v1/object/public/base44-prod/public/69a5cf8a2b7d07f565ee5856/1497e006b_logo.png" rel="icon" type="image/svg+xml">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <link href="api/apps/manifests/69a5cf8a2b7d07f565ee5856/manifest.json" rel="manifest">
+  <title>
+   Grief Quotes
+  </title>
+  <script crossorigin="" src="assets/index-DFjmP-g_.js" type="module">
+  </script>
+  <link crossorigin="" href="assets/index-BRyM-euF.css" rel="stylesheet">
+  <script type="module">
+   let lastPath = "";
+function getPageNameFromPath(path) {
+  const segments = path.split("/").filter(Boolean);
+  return segments[0] || null;
+}
+function trackPageView() {
+  const path = window.location.pathname;
+  if (path === lastPath) return;
+  lastPath = path;
+  const pageName = getPageNameFromPath(path) || "home";
+  const appId = "69a5cf8a2b7d07f565ee5856";
+  const serverUrl = "https://base44.app" || "";
+  if (!appId) return;
+  fetch(`${serverUrl}/app-logs/${appId}/log-user-in-app/${pageName}`, {
+    method: "POST",
+  }).catch(() => {});
+}
+const originalPushState = history.pushState.bind(history);
+history.pushState = function (...args) {
+  originalPushState(...args);
+  trackPageView();
+};
+const originalReplaceState = history.replaceState.bind(history);
+history.replaceState = function (...args) {
+  originalReplaceState(...args);
+  trackPageView();
+};
+window.addEventListener("popstate", trackPageView);
+trackPageView();
+  </script>
+  <meta content="Grief Quotes" property="og:title">
+  <meta content="A digital sanctuary offering comforting grief-related quotes as downloadable images, designed to provide solace and healing words for those navigating loss. Features original and public domain quotes with a warm, African-inspired aesthetic." property="og:description">
+  <meta content="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/render/image/public/base44-prod/public/69a5cf8a2b7d07f565ee5856/1497e006b_logo.png?width=1200&amp;height=630&amp;resize=contain" property="og:image">
+  <meta content="https://grief-quotes-africa.base44.app" property="og:url">
+  <meta content="website" property="og:type">
+  <meta content="Grief Quotes" property="og:site_name">
+  <meta content="summary_large_image" name="twitter:card">
+  <meta content="Grief Quotes" name="twitter:title">
+  <meta content="A digital sanctuary offering comforting grief-related quotes as downloadable images, designed to provide solace and healing words for those navigating loss. Features original and public domain quotes with a warm, African-inspired aesthetic." name="twitter:description">
+  <meta content="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/render/image/public/base44-prod/public/69a5cf8a2b7d07f565ee5856/1497e006b_logo.png?width=1200&amp;height=630&amp;resize=contain" name="twitter:image">
+  <meta content="https://grief-quotes-africa.base44.app" name="twitter:url">
+  <meta content="A digital sanctuary offering comforting grief-related quotes as downloadable images, designed to provide solace and healing words for those navigating loss. Features original and public domain quotes with a warm, African-inspired aesthetic." name="description">
+  <meta content="yes" name="mobile-web-app-capable">
+  <meta content="black" name="apple-mobile-web-app-status-bar-style">
+  <meta content="Grief Quotes" name="apple-mobile-web-app-title">
+  <link href="index.htm" rel="canonical">
+  <script async="true" data-app-id="69a5cf8a2b7d07f565ee5856" data-platform-url="https://app.base44.com" src="static/js/badge.js">
+  </script>
+ </head>
+ <body>
+  <div id="root">
+  </div>
+ </body>
+</html>
